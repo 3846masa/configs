@@ -1,5 +1,5 @@
 import eslint from '@eslint/js';
-import * as eslintConfigPrettier from 'eslint-config-prettier';
+import eslintConfigPrettier from 'eslint-config-prettier';
 import eslintPluginImportX from 'eslint-plugin-import-x';
 import eslintPluginSort from 'eslint-plugin-sort';
 import eslintPluginUnicorn from 'eslint-plugin-unicorn';
