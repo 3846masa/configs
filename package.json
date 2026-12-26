@@ -33,7 +33,7 @@
     "eslint-plugin-import-x": "4.20.4",
     "eslint-plugin-sort": "4.0.0",
     "eslint-plugin-unicorn": "80.0.0",
-    "globals": "17.15.0",
+    "globals": "17.15.1",
     "prettier": "3.10.3",
     "prettier-plugin-packagejson": "3.1.0",
     "prettier-plugin-sort-json": "4.3.0",
